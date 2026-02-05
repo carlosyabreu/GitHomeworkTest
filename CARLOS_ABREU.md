@@ -4,7 +4,7 @@ Actually I'm a big fan of Arsenal club and I don't have just one favourite sport
 
 I would say I like football, tennis, gym and running.
 
-Daniel Bedingfield - If You're Not The One:
+One of favourite song: Daniel Bedingfield - If You're Not The One:
 https://youtu.be/j6nevGNYTkA?list=RDj6nevGNYTkA 
 
 I'm doing software engineering bootcamp course at same time studying AI at Uni as it would add value and experience to my learning journey potentitally increasing job employability.
